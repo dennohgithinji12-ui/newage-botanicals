@@ -9,14 +9,14 @@
 - **SKU Code:** `NAB-SKU-MAR-050`
 - **Lot / Batch Number:** `NAB-2026-MAR-001`
 - **Net Quantity:** 50ml / 1.7 fl oz
-- **Manufacture Date:** 2026-11-27
-- **Best Before / Expiry:** 2028-11-16
+- **Manufacture Date:** 2026-12-03
+- **Best Before / Expiry:** 2028-11-22
 
 ### Harvest & Farm Traceability
 - **Origin Region:** Kitui County, Semi-Arid Eastern Kenya
 - **Vetted Supplier:** Savannah Harvest Oils
 - **Testing Laboratory:** AfriCert Analytical Laboratories
-- **Lab Assay Report ID:** `LAB-REPORT-690637`
+- **Lab Assay Report ID:** `LAB-REPORT-865824`
 
 ---
 

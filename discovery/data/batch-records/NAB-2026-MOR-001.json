@@ -6,18 +6,18 @@
   "botanicalName": "Moringa oleifera",
   "batchSizeUnits": 500,
   "netWeightPerUnit": "250g / 8.8 oz",
-  "manufactureDate": "2026-11-27",
-  "bestBeforeDate": "2028-11-16",
+  "manufactureDate": "2026-12-03",
+  "bestBeforeDate": "2028-11-22",
   "originTraceability": {
     "supplierId": "sup-001",
     "supplierName": "Rift Valley Botanicals",
     "harvestRegion": "Nanyuki, Laikipia County, Kenya (Highland Volcanic Soil)",
-    "rawBatchRef": "RM-618931"
+    "rawBatchRef": "RM-955696"
   },
   "labTesting": {
     "accreditedLabName": "SGS Kenya Phytochemical Laboratory",
-    "labReportNumber": "LAB-REPORT-819066",
-    "testDate": "2026-11-27",
+    "labReportNumber": "LAB-REPORT-378291",
+    "testDate": "2026-12-03",
     "heavyMetals": {
       "leadPpm": 1.1,
       "arsenicPpm": 0.35,
@@ -42,7 +42,7 @@
     "qcDecision": "RELEASE_FOR_SALE",
     "errors": [],
     "warnings": [],
-    "evaluatedAt": "2026-11-27T09:43:38.930Z"
+    "evaluatedAt": "2026-12-03T09:42:35.696Z"
   },
   "digitalVerification": {
     "cryptographicHash": "96fc2c5939f4831bddd252ff100d719a18d70579f68a194e946feb68db7c0b89",

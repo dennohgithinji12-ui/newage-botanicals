@@ -6,18 +6,18 @@
   "botanicalName": "Hibiscus sabdariffa & Cymbopogon citratus",
   "batchSizeUnits": 500,
   "netWeightPerUnit": "150g / 5.3 oz",
-  "manufactureDate": "2026-11-27",
-  "bestBeforeDate": "2028-11-16",
+  "manufactureDate": "2026-12-03",
+  "bestBeforeDate": "2028-11-22",
   "originTraceability": {
     "supplierId": "sup-003",
     "supplierName": "Taita Hills Herbal Collective",
     "harvestRegion": "Taita Taveta Hills & Tsavo Borderland, Kenya",
-    "rawBatchRef": "RM-618941"
+    "rawBatchRef": "RM-955706"
   },
   "labTesting": {
     "accreditedLabName": "KEBS National Metrology & Analytical Lab",
-    "labReportNumber": "LAB-REPORT-893555",
-    "testDate": "2026-11-27",
+    "labReportNumber": "LAB-REPORT-430691",
+    "testDate": "2026-12-03",
     "heavyMetals": {
       "leadPpm": 0.8,
       "arsenicPpm": 0.18,
@@ -42,7 +42,7 @@
     "qcDecision": "RELEASE_FOR_SALE",
     "errors": [],
     "warnings": [],
-    "evaluatedAt": "2026-11-27T09:43:38.941Z"
+    "evaluatedAt": "2026-12-03T09:42:35.706Z"
   },
   "digitalVerification": {
     "cryptographicHash": "0d781b00ff8186f189097c61c77b4c9f50f3571c296ab7d393e5ff443f95e0d4",

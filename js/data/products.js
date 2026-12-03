@@ -6149,7 +6149,7 @@ const PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewCount": 58,
     "tag": "Gentleman's Reserve",
-    "image": "assets/images/products/wild-frankincense-sandalwood-beard-balm.jpg",
+    "image": "assets/images/products/wild-frankincense-sandalwood-beard-balm-photo.jpg",
     "herbs": [
       "frankincense",
       "sandalwood",
@@ -6179,7 +6179,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Warm a dime-sized amount between palms and massage through beard from roots to tips. Shape with wooden comb.",
     "inStock": true,
     "images": [
-      "assets/images/products/wild-frankincense-sandalwood-beard-balm.jpg"
+      "assets/images/products/wild-frankincense-sandalwood-beard-balm-photo.jpg"
     ],
     "whatItDoes": "Crafted for the distinguished gentleman. Pure Kenyan beeswax and Nilotica shea butter infused with sacred frankincense and rich sandalwood to soften bristly facial hair and scent the beard with authority. Tames wild, stray beard hairs with a clean, light natural hold. Nourishes the sensitive skin beneath the beard to prevent itch and flakes"
   },
@@ -6193,7 +6193,7 @@ const PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewCount": 43,
     "tag": "Scalp Detox",
-    "image": "assets/images/products/peppermint-spearmint-scalp-scrub.jpg",
+    "image": "assets/images/products/peppermint-spearmint-scalp-scrub-photo.jpg",
     "herbs": [
       "scalp scrub",
       "pink salt",
@@ -6223,7 +6223,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Part wet hair in the shower. Gently massage into scalp using small circular motions. Rinse thoroughly.",
     "inStock": true,
     "images": [
-      "assets/images/products/peppermint-spearmint-scalp-scrub.jpg"
+      "assets/images/products/peppermint-spearmint-scalp-scrub-photo.jpg"
     ],
     "whatItDoes": "Think of it as a facial scrub for your scalp. Fine mineral salts gently polish away layers of dried edge control, oils, and dry skin, allowing follicles to breathe and hair to thrive. Breaks down heavy silicone and polymer buildup that standard shampoos miss. Icy spearmint tingle awakens micro-capillaries at the base of the skull"
   },
@@ -6237,7 +6237,7 @@ const PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewCount": 39,
     "tag": "Heat Defense",
-    "image": "assets/images/products/brazilian-maracuja-argan-heat-protect-serum.jpg",
+    "image": "assets/images/products/brazilian-maracuja-argan-heat-protect-serum-photo.jpg",
     "herbs": [
       "maracuja",
       "argan oil",
@@ -6266,7 +6266,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Apply 2 to 3 drops to damp hair before blow drying, or across dry sections right before flat ironing.",
     "inStock": true,
     "images": [
-      "assets/images/products/brazilian-maracuja-argan-heat-protect-serum.jpg"
+      "assets/images/products/brazilian-maracuja-argan-heat-protect-serum-photo.jpg"
     ],
     "whatItDoes": "Passiflora edulis seed oil has an exceptionally high thermal flash point. Shields delicate hair cuticles up to 230°C (450°F) during flat ironing and blow drying. Protects natural curl memory from thermal degradation and scorch. Delivers a glass-hair silk finish with zero greasy weight"
   },
@@ -6280,7 +6280,7 @@ const PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewCount": 78,
     "tag": "Zero Waste",
-    "image": "assets/images/products/amla-shikakai-herbal-shampoo-bar.jpg",
+    "image": "assets/images/products/amla-shikakai-herbal-shampoo-bar-photo.jpg",
     "herbs": [
       "shikakai",
       "amla",
@@ -6309,7 +6309,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Rub bar between wet hands or directly onto wet scalp to generate rich foam. Rinse thoroughly.",
     "inStock": true,
     "images": [
-      "assets/images/products/amla-shikakai-herbal-shampoo-bar.jpg"
+      "assets/images/products/amla-shikakai-herbal-shampoo-bar-photo.jpg"
     ],
     "whatItDoes": "Shikakai translates to 'Fruit for the Hair'. Packed with natural plant saponins that create a gentle, thick lather without synthetic sulfates, SLS, or plastic bottle waste. Natural low pH preserves the scalp's protective acid mantle. Lasts for 60+ washes (equivalent to 3 standard liquid shampoo bottles)"
   },
@@ -6323,7 +6323,7 @@ const PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewCount": 53,
     "tag": "Intense Moisture",
-    "image": "assets/images/products/kenyan-macadamia-deep-repair-hair-mask.jpg",
+    "image": "assets/images/products/kenyan-macadamia-deep-repair-hair-mask-photo.jpg",
     "herbs": [
       "macadamia oil",
       "palmitoleic acid",
@@ -6353,7 +6353,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Coat hair generously from roots to tips. Cover with a warm towel or shower cap for 25 minutes before rinsing.",
     "inStock": true,
     "images": [
-      "assets/images/products/kenyan-macadamia-deep-repair-hair-mask.jpg"
+      "assets/images/products/kenyan-macadamia-deep-repair-hair-mask-photo.jpg"
     ],
     "whatItDoes": "Macadamia oil is one of the few plant sources rich in palmitoleic acid (Omega-7), which penetrates deep into the inner hair cortex to rebuild porous, damaged protein bonds. Restores elasticity to chronically dry, color-treated, or relaxed hair. Eliminates tangles and makes wet detangling effortless"
   },
@@ -6367,7 +6367,7 @@ const PRODUCTS_DATA = [
     "rating": 5,
     "reviewCount": 145,
     "tag": "African Panacea",
-    "image": "assets/images/products/mukombero-mondia-whitei-root-elixir.jpg",
+    "image": "assets/images/products/mukombero-mondia-whitei-root-elixir-photo.jpg",
     "herbs": [
       "mukombero",
       "mondia whitei",
@@ -6400,7 +6400,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Take 1 full dropper in warm water 45 minutes before intimate connection, or chew 1 root piece daily.",
     "inStock": true,
     "images": [
-      "assets/images/products/mukombero-mondia-whitei-root-elixir.jpg"
+      "assets/images/products/mukombero-mondia-whitei-root-elixir-photo.jpg"
     ],
     "whatItDoes": "Revered across Western Kenya and Central Africa as the king of aphrodisiac roots ('White's Ginger'). Naturally sweet and vanilla-scented, Mukombero enhances nitric oxide synthesis and vitality. Stimulates endothelial nitric oxide pathways for robust pelvic circulation. Traditional tonic for enhancing endurance, virility, and sexual desire"
   },
@@ -6414,7 +6414,7 @@ const PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewCount": 108,
     "tag": "High Potency",
-    "image": "assets/images/products/tongkat-ali-fadogia-anabolic-matrix.jpg",
+    "image": "assets/images/products/tongkat-ali-fadogia-anabolic-matrix-photo.jpg",
     "herbs": [
       "tongkat ali",
       "longjack",
@@ -6444,7 +6444,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Take 1 capsule with breakfast for 5 days on, 2 days off. Cycle for 8 weeks.",
     "inStock": true,
     "images": [
-      "assets/images/products/tongkat-ali-fadogia-anabolic-matrix.jpg"
+      "assets/images/products/tongkat-ali-fadogia-anabolic-matrix-photo.jpg"
     ],
     "whatItDoes": "The gold standard for natural male hormonal optimization. 200:1 root extract of wild Longjack paired with African Fadogia agrestis to liberate bound testosterone from SHBG proteins. Fosters optimal natural luteinizing hormone and free testosterone levels. Enhances gym strength, lean muscle recovery, and athletic drive"
   },
@@ -6458,7 +6458,7 @@ const PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewCount": 73,
     "tag": "Prostate Flow",
-    "image": "assets/images/products/saw-palmetto-pygeum-prostate-shield.jpg",
+    "image": "assets/images/products/saw-palmetto-pygeum-prostate-shield-photo.jpg",
     "herbs": [
       "saw palmetto",
       "pygeum",
@@ -6488,7 +6488,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Take 1 softgel twice daily with meals.",
     "inStock": true,
     "images": [
-      "assets/images/products/saw-palmetto-pygeum-prostate-shield.jpg"
+      "assets/images/products/saw-palmetto-pygeum-prostate-shield-photo.jpg"
     ],
     "whatItDoes": "Combines 85% fatty acid saw palmetto berry extract with sustainable, non-endangered cultivated African Pygeum and stinging nettle root. Inhibits 5-alpha reductase conversion of testosterone to DHT. Reduces nocturnal bathroom trips so you sleep undisturbed through the night. Enhances urinary stream force and relieves pelvic fullness sensations"
   },
@@ -6502,7 +6502,7 @@ const PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewCount": 49,
     "tag": "Reproductive Qi",
-    "image": "assets/images/products/pumpkin-seed-zinc-reproductive-nectar.jpg",
+    "image": "assets/images/products/pumpkin-seed-zinc-reproductive-nectar-photo.jpg",
     "herbs": [
       "pumpkin seed oil",
       "pine pollen",
@@ -6532,7 +6532,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Take 1 full tablespoon directly by mouth or drizzled over warm savory food daily.",
     "inStock": true,
     "images": [
-      "assets/images/products/pumpkin-seed-zinc-reproductive-nectar.jpg"
+      "assets/images/products/pumpkin-seed-zinc-reproductive-nectar-photo.jpg"
     ],
     "whatItDoes": "Deep emerald green Austrian-grade pumpkin seed oil blended with raw cracked-cell wild pine pollen. A potent botanical treasure of natural plant androgens and bioavailable zinc. Concentrated bioavailable zinc directly supports healthy spermatogenesis and volume. Natural plant brassinosteroids assist hormonal tone"
   },
@@ -6546,7 +6546,7 @@ const PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewCount": 88,
     "tag": "Sensual Fire",
-    "image": "assets/images/products/horny-goat-weed-epimedium-fire-drops.jpg",
+    "image": "assets/images/products/horny-goat-weed-epimedium-fire-drops-photo.jpg",
     "herbs": [
       "epimedium",
       "horny goat weed",
@@ -6576,7 +6576,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Take 30 drops in a small glass of warm water 30 to 45 minutes before intimate connection.",
     "inStock": true,
     "images": [
-      "assets/images/products/horny-goat-weed-epimedium-fire-drops.jpg"
+      "assets/images/products/horny-goat-weed-epimedium-fire-drops-photo.jpg"
     ],
     "whatItDoes": "Standardized to 20% icariin, nature's botanical PDE-5 modulator. Combined with sensual Mexican Damiana leaf to enhance nerve sensitivity and warm intimacy. Icariin encourages healthy arterial blood flow to penile corpora cavernosa. Damiana soothes mental anxiety and invites sensual presence"
   },
