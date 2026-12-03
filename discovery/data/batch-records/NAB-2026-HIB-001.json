@@ -12,11 +12,11 @@
     "supplierId": "sup-003",
     "supplierName": "Taita Hills Herbal Collective",
     "harvestRegion": "Taita Taveta Hills & Tsavo Borderland, Kenya",
-    "rawBatchRef": "RM-955706"
+    "rawBatchRef": "RM-321863"
   },
   "labTesting": {
     "accreditedLabName": "KEBS National Metrology & Analytical Lab",
-    "labReportNumber": "LAB-REPORT-430691",
+    "labReportNumber": "LAB-REPORT-334438",
     "testDate": "2026-12-03",
     "heavyMetals": {
       "leadPpm": 0.8,
@@ -42,7 +42,7 @@
     "qcDecision": "RELEASE_FOR_SALE",
     "errors": [],
     "warnings": [],
-    "evaluatedAt": "2026-12-03T09:42:35.706Z"
+    "evaluatedAt": "2026-12-03T09:48:41.863Z"
   },
   "digitalVerification": {
     "cryptographicHash": "0d781b00ff8186f189097c61c77b4c9f50f3571c296ab7d393e5ff443f95e0d4",

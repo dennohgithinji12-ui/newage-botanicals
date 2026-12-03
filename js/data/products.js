@@ -6590,7 +6590,7 @@ const PRODUCTS_DATA = [
     "rating": 5,
     "reviewCount": 124,
     "tag": "Conqueror of Mountains",
-    "image": "assets/images/products/shilajit-himalayan-fulvic-resin.jpg",
+    "image": "assets/images/products/shilajit-himalayan-fulvic-resin-photo.jpg",
     "herbs": [
       "shilajit",
       "fulvic acid",
@@ -6620,7 +6620,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Dissolve a rice-grain sized portion (approx. 250mg) in warm water, herbal tea, or milk at dawn.",
     "inStock": true,
     "images": [
-      "assets/images/products/shilajit-himalayan-fulvic-resin.jpg"
+      "assets/images/products/shilajit-himalayan-fulvic-resin-photo.jpg"
     ],
     "whatItDoes": "Wild-harvested above 16,000 feet in the pristine Himalayas. Pure, sticky gold-grade resin containing over 84 ionic trace minerals and 65% fulvic acid to transport energy directly into mitochondria. Clinically shown to support total and free testosterone in healthy men. Fulvic acid transports trace minerals directly through cellular lipid membranes"
   },
@@ -6634,7 +6634,7 @@ const PRODUCTS_DATA = [
     "rating": 4.8,
     "reviewCount": 46,
     "tag": "Beard Density",
-    "image": "assets/images/products/fenugreek-saw-palmetto-beard-body-tonic.jpg",
+    "image": "assets/images/products/fenugreek-saw-palmetto-beard-body-tonic-photo.jpg",
     "herbs": [
       "fenugreek",
       "nettle root",
@@ -6664,7 +6664,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Take 2 capsules daily with breakfast and a glass of spring water.",
     "inStock": true,
     "images": [
-      "assets/images/products/fenugreek-saw-palmetto-beard-body-tonic.jpg"
+      "assets/images/products/fenugreek-saw-palmetto-beard-body-tonic-photo.jpg"
     ],
     "whatItDoes": "Nourishes facial hair follicles from within. Sprouted fenugreek saponins combine with stinging nettle root to inhibit follicle-choking DHT while supplying sulfur and proteins for thick beard growth. Fills in sparse, patchy beard areas by encouraging dormant facial follicles. Nettle root binds sex hormone-binding globulin to optimize free androgen use"
   },
@@ -6766,7 +6766,7 @@ const PRODUCTS_DATA = [
     "rating": 4.9,
     "reviewCount": 104,
     "tag": "Hormone Harmony",
-    "image": "assets/images/products/shatavari-wild-yam-hormone-balance-elixir.jpg",
+    "image": "assets/images/products/shatavari-wild-yam-hormone-balance-elixir-photo.jpg",
     "herbs": [
       "shatavari",
       "wild yam",
@@ -6796,7 +6796,7 @@ const PRODUCTS_DATA = [
     "ritualGuide": "Take 30 drops in warm water twice daily, especially throughout the luteal phase of your cycle.",
     "inStock": true,
     "images": [
-      "assets/images/products/shatavari-wild-yam-hormone-balance-elixir.jpg"
+      "assets/images/products/shatavari-wild-yam-hormone-balance-elixir-photo.jpg"
     ],
     "whatItDoes": "Shatavari translates poetically as 'She Who Possesses a Hundred Husbands'. Combined with wild yam root, this formula gently nourishes the female endocrine and reproductive system. Contains natural phyto-estrogenic saponins that modulate estrogen receptor fluctuations. Restores natural tissue mucosal moisture and elasticity throughout the body"
   },

@@ -12,11 +12,11 @@
     "supplierId": "sup-002",
     "supplierName": "Baobab Swahili Coast Coop",
     "harvestRegion": "Kilifi & Kwale Coastal Lowlands, Kenya",
-    "rawBatchRef": "RM-955698"
+    "rawBatchRef": "RM-321858"
   },
   "labTesting": {
     "accreditedLabName": "KEBS National Metrology & Analytical Lab",
-    "labReportNumber": "LAB-REPORT-136812",
+    "labReportNumber": "LAB-REPORT-311981",
     "testDate": "2026-12-03",
     "heavyMetals": {
       "leadPpm": 0.6,
@@ -42,7 +42,7 @@
     "qcDecision": "RELEASE_FOR_SALE",
     "errors": [],
     "warnings": [],
-    "evaluatedAt": "2026-12-03T09:42:35.698Z"
+    "evaluatedAt": "2026-12-03T09:48:41.858Z"
   },
   "digitalVerification": {
     "cryptographicHash": "4048ccd2a96163033ff7ae2d1e7506871b2d675ed3ca1e767b736e62f6559c25",
